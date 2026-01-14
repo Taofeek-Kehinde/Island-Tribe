@@ -1,0 +1,1 @@
+var _gameDisplayName="Island Tribe";var _domain="acer";try{var _gameDescription="Help guide your Island Tribe safely away from an erupting volcano!"}catch(e){var _gameDescription=""};
